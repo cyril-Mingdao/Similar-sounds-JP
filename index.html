@@ -762,7 +762,7 @@ d.addEventListener('fullscreenchange',function(){if(!fsEl()&&fs){fs=false;f.hidd
 /* 下載鈕：先預覽（不進入全螢幕），再按「下載 PDF」。Chrome／Edge 電腦版開「另存新檔」並預設桌面，其他瀏覽器用一般下載。
    © 2026 詹宗龍（臺中明道中學） */
 (() => {
-  const DOCS = [{"tab": "講義(小組)", "title": "學思達講義(小組)《聽日語拼台羅》", "img": ["handout-1.webp?v=bc0d6676", "handout-2.webp?v=0fc2345b", "handout-3.webp?v=6a9e2529", "handout-4.webp?v=c62322c7", "handout-5.webp?v=ba928ec6"], "pdf": "handout.pdf?v=3ecf1e00", "name": "詹宗龍-聽日語拼台羅-學思達講義(小組).pdf", "wide": true, "tl": "handout-text.json?v=a197aef6"}, {"tab": "講義(個人)", "title": "學思達講義(個人)《聽日語拼台羅》", "img": ["handout-personal-1.webp?v=601da26c", "handout-personal-2.webp?v=4b5a9d56"], "pdf": "handout-personal.pdf?v=4da36709", "name": "詹宗龍-聽日語拼台羅-學思達講義(個人).pdf", "wide": true, "tl": "handout-personal-text.json?v=abedad7c"}], LINKS = [];
+  const DOCS = [{"tab": "講義(小組)", "title": "學思達講義(小組)《聽日語拼台羅》", "img": ["handout-1.webp?v=bc0d6676", "handout-2.webp?v=0fc2345b", "handout-3.webp?v=6a9e2529", "handout-4.webp?v=c62322c7", "handout-5.webp?v=ba928ec6"], "pdf": "handout.pdf?v=3ecf1e00", "name": "詹宗龍-聽日語拼台羅-學思達講義(小組).pdf", "wide": true, "tl": "handout-text.json?v=a197aef6"}, {"tab": "講義(個人)", "title": "學思達講義(個人)《聽日語拼台羅》", "img": ["handout-personal-1.webp?v=568b14ce", "handout-personal-2.webp?v=4b5a9d56"], "pdf": "handout-personal.pdf?v=4da36709", "name": "詹宗龍-聽日語拼台羅-學思達講義(個人).pdf", "wide": true, "tl": "handout-personal-text.json?v=5edfda6d"}], LINKS = [];
   const d = document, $ = id => d.getElementById(id);
   const ov = d.createElement('div');
   ov.id = 'thk'; ov.hidden = true; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', '下載');
